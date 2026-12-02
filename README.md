@@ -619,4 +619,4 @@ Without it, one might have demanded evidence.
 
 ---
 
-> **Parody notice:** This README is a satirical critique of the original project's public documentation. Fictional certifications, benchmarks, slogans, architectural diagrams, support procedures and development plans are included for comedic purposes. No claim is made that the application is malicious, that collected information is misused, or that its actual encryption implementation is defective. Those conclusions would require independent technical investigation.
+
